@@ -12,7 +12,7 @@
 
 I’m especially interested in what happens when an AI assistant can take action. How does it know whether its information is up to date? Who decides which records it can read or change? Those questions are why I’m studying data engineering and AI security together.
 
-I’d like to put that knowledge to work in my own community. One idea I’m exploring is a way for people in Chennai to check whether a flood warning is current, who issued it and which streets it covers.
+I want to use data engineering and AI to help communities understand how **social, economic and ecological issues** affect one another. I’m especially interested in who benefits from new technology, who bears its costs and how we can improve everyday life while protecting the natural world.
 
 ## What I build
 
@@ -67,9 +67,9 @@ Take an electricity report that shows consumption rising from 9 to 12 kWh. Befor
 
 ## Why these questions matter to me
 
-If a flood warning reached my family chat tonight, I’d want to know when it was issued and whether it covered the road my parents take home. A forwarded screenshot can lose both details. I’d like to build tools that help people trace local warnings to their source, especially during floods or disease outbreaks.
+A city can grow while some families find it harder to afford clean water or reach essential services. I’m curious about what gets lost in citywide averages and how local data could help residents make a case for better services in their neighbourhoods.
 
-I’m equally curious about changes that take years to see. How much monsoon rain is still available in Chennai during the dry months? Where does household waste go after collection, and who handles it? When a city expands into a forest, what happens to the wildlife that lived there?
+How much monsoon rain is still available in Chennai during the dry months? Where does household waste go after collection, and who handles it? When a city expands into a forest, what happens to the wildlife that lived there?
 
 I also want to understand the cost of the software I build. One experiment I’d like to run is to compare a database lookup, a small model and a larger model on the same task, measuring energy use alongside answer quality.
 
