@@ -1,126 +1,82 @@
-<div align="center">
+[![Puvinthar Stephen · AI Engineer · Chennai, India](./profile.svg)](https://puvinthar-stephen.vercel.app/)
 
-# Puvinthar S
-### Data Engineer
+<p align="center">
+  <a href="https://puvinthar-stephen.vercel.app/"><strong>Visit my portfolio ↗</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/puvinthar-stephen/">LinkedIn</a>
+  &nbsp; · &nbsp;
+  <a href="mailto:puvinthar77@gmail.com">Email me</a>
+</p>
 
-**Python • SQL • ETL Pipelines • RAG Systems • AWS • Docker**
+**I’m Puvinthar. I build web applications and AI assistants in Chennai.** At SRY LABS, I work across Next.js interfaces, NestJS APIs and PostgreSQL. I also use Python to connect assistants to tools, write browser and API tests, and help with Azure deployments.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/puvinthar-stephen)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Puvinthar)
-[![Portfolio](https://img.shields.io/badge/Portfolio-1B2A4A?style=flat-square&logo=vercel&logoColor=white)](https://puvinthar-stephen.vercel.app)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:puvinthar77@gmail.com)
+I’m the person who clicks **Save**, sees “Saved successfully” and immediately reloads the page. I’d like a second opinion from the database.
 
-</div>
+## Selected work
 
----
+### [Epoch Zero](https://puvinthar-stephen.vercel.app/#epoch-zero) · Final-year project
 
-## About
+**Two satellites cross on a map. Were they ever close at the same time?**
 
-Data Engineer with 3 internships --- shipping production ETL pipelines, RAG systems, and containerized applications.
-Core proficiency in Python and SQL — experienced across the full data lifecycle, from pipeline architecture and model deployment to cloud infrastructure.
+Our team of four built a prototype to investigate that question. We used SGP4 to calculate baseline orbits, trained a neural network to estimate corrections and compared positions at matching times. Our 3D viewer let us replay a close pass and inspect both paths.
 
-- 🔧 **Currently building:** Agentic AI systems, offline NLP tools, no-code data frameworks
-- 📍 **Based in:** Chennai, India
-- 🎓 **IBM Certified AI Engineer**
+The detail I keep coming back to is what happens *between* measurements. The closest distance we sampled could still miss a closer approach.
 
----
+[View the team project ↗](https://github.com/Puvinthar/satellite-collision-prediction) &nbsp; · &nbsp; Python · PyTorch · SGP4 · Flask · Three.js
 
-## Tech Stack
+### [Agentic AI](https://github.com/Puvinthar/Agentic-AI) · Natural language to SQL
 
-**Languages**
-```
-Python (async, OOP, decorators)    SQL (PostgreSQL, query optimization)
-```
+I built a way to ask PostgreSQL questions in everyday language. LangGraph coordinates the workflow, FAISS retrieves relevant context and PostgreSQL keeps track of the conversation.
 
-**Data Engineering**
-```
-ETL/ELT Pipelines    PySpark    Databricks    Pandas    Schema Design    Data Validation
-```
+### [No-code ETL](https://github.com/Puvinthar/Custom-ETL-tool) · Data preparation
 
-**AI & Machine Learning**
-```
-RAG Architectures    FAISS    LLM Fine-Tuning    PyTorch    TensorFlow    Scikit-learn    Vosk (Offline ASR)
-```
+I built a Streamlit app to clean CSV, JSON and API data before loading it into PostgreSQL. In a separate [visual pipeline builder](https://puvinthar-stephen.vercel.app/#etl-builder), I made each step switchable so someone could spot exactly which filter made half their report disappear.
 
-**Infrastructure & DevOps**
-```
-Docker    AWS (S3, EC2)    CI/CD (GitHub Actions)    Git
-```
+### [Jarvis](https://puvinthar-stephen.vercel.app/#jarvis) · Offline voice control
 
-**Frameworks & Tools**
-```
-FastAPI    LangGraph    Streamlit    PostgreSQL    pyttsx3
-```
+My Windows assistant opens apps, checks system health and speaks back without sending recordings to a server. I separated wake-word detection from command recognition so a quiet room sends Jarvis back to sleep.
 
----
+## What I’m exploring
 
-## Featured Projects
+If a flood warning reached your family chat tonight, could you tell whether it was issued ten minutes ago or last monsoon?
 
-### [Jarvis – Voice-Controlled OS Manipulator](https://github.com/Puvinthar/jarvis)
-> Fully offline, CPU-only voice assistant for Windows — no cloud API, no GPU required.
+That’s where my interests in **data engineering, AI and agent security** come together. I’d like to build tools that trace an alert to its source, explain who it affects and keep an unauthorised edit from changing the advice.
 
-- **92% command recognition accuracy** across 130-phrase grammar-constrained vocabulary
-- Modular async architecture: `Ear` (Vosk STT) → `Brain` (command router) → `Mouth` (Windows SAPI5 TTS)
-- 30+ voice commands: app control, system diagnostics, PC lock/sleep/shutdown via direct Windows API calls
-- Packaged into a single `Jarvis.exe` (40 MB) using PyInstaller — zero-dependency deployment
+| Question I’m working through | Reading |
+| --- | --- |
+| How should a pipeline handle readings that arrive after a report goes out? | [The Dataflow Model](https://research.google/pubs/the-dataflow-model-a-practical-approach-to-balancing-correctness-latency-and-cost-in-massive-scale-unbounded-out-of-order-data-processing/) |
+| What stops an assistant from following instructions hidden inside a document? | [AgentDojo](https://arxiv.org/abs/2406.13352) |
+| When would a database lookup give the same answer as a model while using less energy? | [Power Hungry Processing](https://arxiv.org/abs/2311.16863) |
 
-`Python` `asyncio` `Vosk` `pyttsx3` `ctypes` `psutil` `PyInstaller`
+<details>
+<summary><strong>Tools I use</strong></summary>
 
----
+- **Web** · TypeScript, React, Next.js, Tailwind CSS, GSAP, NestJS, Prisma
+- **Data** · Python, SQL, PostgreSQL, pandas, PySpark, Databricks
+- **AI** · FastAPI, LangGraph, FAISS, Groq, PyTorch
+- **Testing and deployment** · Playwright, Postman, Locust, Docker, GitHub Actions, Azure, AWS
 
-### [Full-Stack Agentic AI System](https://github.com/Puvinthar/agent-sql)
-> Multi-agent reasoning system with natural language-to-SQL interface.
+</details>
 
-- Autonomous task orchestration using **FastAPI + LangGraph**
-- Context-aware RAG with long-session memory via **FAISS vector search + PostgreSQL**
-- NL2SQL interface: users query databases directly via plain English
+<details>
+<summary><strong>Experience, education and training</strong></summary>
 
-`Python` `FastAPI` `LangGraph` `PostgreSQL` `FAISS`
+| When | Role |
+| --- | --- |
+| Aug 2026 – present | AI Engineer · SRY LABS |
+| Jun – Jul 2025 | DevOps Intern · Postiefs Technologies |
+| Jul – Aug 2024 | Data Science Intern · CodSoft |
 
----
+**Annamalai University** · B.E. in Computer Science and Engineering (Data Science), 2022–2026. I served as General Secretary of our Computer Society of India student chapter and organised workshops with industry professionals.
 
-### [Custom No-Code ETL Framework](https://github.com/Puvinthar/etl-no-code)
-> Drag-and-drop data pipeline builder — zero manual code required.
+- IBM AI Engineering Professional Certificate · 2025
+- Fundamentals of Analytics on AWS · 2024
+- Accenture Data Analytics and Visualization Job Simulation via Forage · 2024
 
-- Automated ingestion from REST APIs, CSVs, and JSON sources via Streamlit UI
-- Intelligent transformation engine: outlier detection, feature scaling, schema inference
-- Loads production-ready datasets directly to PostgreSQL
+</details>
 
-`Python` `Streamlit` `Scikit-learn` `PostgreSQL`
+## Let’s build something together
 
----
+I’m open to **AI engineering and full-stack roles**. I’d also love to start or join a tech circle where freelancers, developers and people with local knowledge work together on water conservation, waste education and greener computing.
 
-## Work Experience
-
-| Role | Company | Period | Key Outcome |
-|------|---------|--------|-------------|
-| DevOps Intern | Postiefs | June–July 2025 | CI/CD pipelines for 5+ microservices |
-| AI Engineer Intern | NullClass | Jan–Feb 2025 | 40% improvement in FAQ retrieval relevance |
-| Data Science Intern | Codsoft | Jul–Aug 2024 | ETL pipelines processing 1M+ records, 90% model accuracy |
-
----
-
-## Certifications
-
-- 🏅 **IBM Professional AI Engineer** — Coursera (June 2025)
-- 🏅 **Fundamentals of Analytics on AWS** — Amazon Web Services (Apr 2024)
-- 🏅 **Data Analytics & Visualization** — Accenture Forage (June 2024)
-- 🏅 **Introduction to AI** — Infosys (June 2025)
-
----
-
-## GitHub Stats
-
-<div align="center">
-
-![Puvinthar's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Puvinthar&show_icons=true&theme=default&hide_border=true&title_color=1B2A4A&icon_color=1F4E8C&text_color=374151)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Puvinthar&layout=compact&hide_border=true&title_color=1B2A4A&text_color=374151)
-
-</div>
-
----
-
-<div align="center">
-<sub>Open to Data Engineer roles — full-time, contract, and remote opportunities.</sub>
-</div>
+[puvinthar77@gmail.com](mailto:puvinthar77@gmail.com) &nbsp; · &nbsp; [Explore the rest of my work ↗](https://puvinthar-stephen.vercel.app/#projects)
