@@ -8,11 +8,11 @@
   <a href="mailto:puvinthar77@gmail.com">Email me</a>
 </p>
 
-**I’m Puvinthar Stephen, an AI engineer in Chennai. I build tools that help people ask questions about their data and check the answers for themselves.**
+**I’m Puvinthar Stephen, an AI engineer based in Chennai.** I build web applications, data pipelines and AI assistants. My projects range from a voice assistant that runs offline to a tool that turns everyday questions into SQL queries.
 
-One of my favourite features in a project is a small switch. In my visual data pipeline builder, you can turn off a filter and see how many rows come back. When a report looks wrong, that switch gives you a way to investigate it without reading a line of code.
+I’m especially interested in what happens when an AI assistant can take action. How does it know whether its information is up to date? Who decides which records it can read or change? Those questions are why I’m studying data engineering and AI security together.
 
-That’s the part of engineering I enjoy most. I like working across the interface, the API and the data underneath, especially when a decision in one layer changes what someone believes in another.
+I’d like to put that knowledge to work in my own community. One idea I’m exploring is a way for people in Chennai to check whether a flood warning is current, who issued it and which streets it covers.
 
 ## What I build
 
